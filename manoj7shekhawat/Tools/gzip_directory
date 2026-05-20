@@ -16,3 +16,8 @@ Solution:
 mkdir -p /root/test
 
 tar -jcvf backup.tar.bz2 /usr/local -C /root/test
+
+-j: Compresses the archive using bzip2 format.
+-c: Creates a new archive file.
+-f /root/backup.tar.bz2: Specifies the exact filename and destination path for the final backup file.
+-C /usr/local: Temporarily changes the directory to /usr/local before starting the compression process.
